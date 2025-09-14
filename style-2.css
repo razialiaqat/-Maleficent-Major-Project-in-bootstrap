@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+  }
+
+  body{
+    font-family:'Montrserrat', Sans-serif;
+  }
+  /*TYpography css start*/
+  h1 {
+    font-size: 40px;
+    line-height: 38px;
+    color:white;
+    font-weight:bold;
+  }
+
+  h2 {
+    font-size: 20px;
+    line-height:5px;
+    color:black;
+    font-weight: bolder;
+  }
+
+  h3 {
+    font-size: 14px;
+    line-height:20px;
+    color:rgb(243, 236, 236);
+    font-weight: bold;
+  }
+
+  h4 {
+    font-size:9px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color:rgb(141, 138, 138);
+  }
+/*TYpography css end*/
+  /*navbar-start*/
+.navbar{
+  background-color:black;
+    
+}
+.fa-circle{
+  color: green;
+  border-radius: 50%;
+  font-size: 30px;
+  margin-left: 150px;
+  padding-right: 30px;
+ }
+.navbar-brand{
+  font-size: 20px;
+  font-weight:bold;
+  margin-left: 100px;
+  color: white;
+}
+.nav-link{
+  color: white;
+  padding-right:0px 30px;
+}
+.fa-bars{
+  color: white;
+}
+.navbar-toggler:focus{
+  box-shadow: none;
+  color:white;
+}
+/*Navbar css end*/
+  /*banner- header*/
+  .header-banner {
+    background-color:black;
+  }
+.header-banner-text h1{
+  font-size: 3vw;
+    line-height: calc(3vw+10px);
+}
+.rapper{
+  width: 100%;
+  height: 100%;
+}
+.header-banner-image{
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.button-1{
+  width: 130px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: rgb(22, 204, 101);
+  color: white;
+ 
+}
+/*features*/
+.banner-content{
+  background-color: black;
+}
+
+.img-circle{
+  width: 100%;;
+  border-radius: 50%;
+ }
+.button{
+  width: 130px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: rgb(22, 204, 101);
+  color: white;
+}
+  /*doller*/
+  .card{
+    background-color:black;
+    padding-bottom: 20px;
+  }
+  /*paragraph*/
+  .paragraph{
+    background-color: black;
+  }
+  /*video*/
+#video{
+  width: 100%;
+  height: 50%;
+  
+ }
+/*gallery*/
+.imagee-gallery{
+  width: 100%;
+  height: 80%;
+  margin-left: 10px;
+  border: 10px solid black;
+ }
+/*faces-img*/
+.square-img{
+  width: 100%;
+  margin-left: 15px;
+}
+.para{
+  font-size: 12px;
+  font-weight: 800;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  text-align: left;
+  margin-left: 10px;
+  padding-bottom: 5px;
+  padding-top: 35px; 
+  
+  
+ 
+}
+image
+.half-image{
+  width: 50%;
+  margin-left: 150px;
+}
+/*rticle*/
+.article{
+  background-color: white;
+  width: 100%;
+}
+.article-h4{
+  font-size: 10px;
+  text-align:left ;
+  margin-left:10px;
+ 
+
+}
+.article-img{
+  width: 100%;
+}
+/*google-map*/
+.map{
+  text-align: center;
+  margin-right: 30px;
+ }
+/*footer*/
+.fa-circle{
+  color: rgb(6, 90, 6);
+  border-radius: 50%;
+  font-size: 30px;
+  margin-left: 5px;
+}
+
+.footer-heading{
+  font-size: 18px;
+ }
+.footer-para-1{
+    font-size: 8px;
+    padding-top: 5px;
+    border-top: 1px solid white;
+    color: rgb(216, 202, 202);
+  }
+  .footer-para{
+    font-size: 10px;
+    line-height: 20px;
+    color: rgb(216, 202, 202);
+  }
+  .doller-1{
+    background-color: black;
+  }
